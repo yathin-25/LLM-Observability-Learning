@@ -1,3 +1,4 @@
+<img width="1915" height="822" alt="langfuse_trace" src="https://github.com/user-attachments/assets/b3c2f2a0-a2c3-4f4f-9388-1e2c2d8a0738" />
 # LLM Observability Learning
 
 ## Overview
